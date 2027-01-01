@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "date": "2027-01-01",
+  "bytes": 17598533,
+  "sha256": "3ffc84c6b13c6f1fa1031a0cccb6784f31ab3afcff5cf1e297a3ef636016a652",
+  "exe_bytes": 22682552,
+  "exe_sha256": "8876683f975c20cf55601b85988c76562b98bb32610ca6271866c98ffaec5676",
+  "runtime": "win-x64",
+  "packaging": "zip",
+  "commit": "7083200cb9e89db0ea4cf997191d1dc58f5a3e6d"
+}
