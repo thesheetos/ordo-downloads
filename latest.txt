@@ -1,16 +1,7 @@
 {
-  "version": "1.0.0",
-  "date": "2027-01-01",
-  "bytes": 17598189,
-  "sha256": "3a30c6e2292934f2e16f0928eea3836fbf182a60e1e68bab6febe34038208716",
-  "exe_bytes": 22682115,
-  "exe_sha256": "2f8d5563995b54b6d06445d1941ed93741aa120fc3910d6135685f1eee5742bd",
-  "runtime": "win-x64",
-  "packaging": "zip",
-  "commit": "aab70a416ac9599262e4011ad049e0cd61f1c18e",
   "phone_bytes": 1137123,
   "phone_sha256": "8bbeb8fbadcb453e8542124e960c3a7eb81b97873cbdc627cd520cb62018447e",
-  "phone_commit": "81ee6ff6df25fcd17e1a33cee3aa48e08c338e53",
+  "phone_commit": "7b92ef52c9effe8497048b8fb22fae4451cbd37f",
   "phone_date": "2027-01-01",
   "phone_file": "app.apk"
 }
